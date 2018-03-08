@@ -1,4 +1,3 @@
-# todo
 ## pet profiles
 1. reset style
 2. basic premades
